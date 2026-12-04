@@ -78,6 +78,26 @@ body{overflow-x:clip}header{box-shadow:none}.hero{width:100vw;margin:0 0 0 calc(
 .premium-card .add:hover{background:#36363b;transform:translateY(-1px)}
 .premium-card .add span{font-size:16px;line-height:1}
 @media(max-width:700px){.premium-card{border-radius:14px}.premium-card .ph{padding:8px}.premium-card .cb{padding:11px 10px 12px;gap:6px}.premium-card .cb h3{font-size:12px;min-height:34px}.premium-card .pr{font-size:17px}.premium-card .add{padding:10px 8px;font-size:11px}}
+
+/* Consistent white product-image backgrounds across the catalog */
+.ph,
+.gal,
+.sl,
+.pd .big,
+.premium-card .ph,
+.it img {
+  background:#fff !important;
+}
+.ph img,
+.sl img,
+.pd .big img,
+.it img {
+  object-fit:contain !important;
+  background:#fff !important;
+}
+.premium-card .ph {
+  background:#fff !important;
+}
 </style></head><body>
 <div class="top">Pronta entrega · Envio rápido · Compra segura</div>
 <header><div class="hd"><a class="logo" href="#" onclick="go('');return false">Elite<small>IMPORTS</small></a><nav class="nv"><a href="#catalogo">Catálogo</a><a href="#como">Como comprar</a><a href="#contato">Contato</a></nav>
